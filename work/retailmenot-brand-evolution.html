@@ -359,6 +359,7 @@
   .contact-links a{color:inherit;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:3px}
   .contact-links .ico{width:.75em;height:.75em;vertical-align:baseline}
   @media(max-width:700px){.contact{grid-template-columns:1fr}.contact .contact-links{grid-column:1;grid-row:auto;margin:28px 0 0}}
+  .case-hero + .impact{margin-top:40px!important}@media(max-width:800px){.case-hero + .impact{margin-top:24px!important}}
 </style>
 </head>
 <body>
@@ -375,6 +376,21 @@
       <div><dt>Partners</dt><dd>The Distillery Project, Young &amp; Rubicam, and our Product Design and UX teams</dd></div>
     </dl>
   </header>
+
+  <section class="impact"><div class="wrap">
+    <div class="ch-label">The impact</div>
+    <div class="stats">
+      <div><b>~$2M</b><span>in revenue from Cash Back Day, the shopping holiday we created, now officially recognized by the National Day Calendar</span></div>
+      <div><b>+30%</b><span>engagement from the redesigned welcome email series</span></div>
+      <div><b>#1</b><span>in our category for holiday consideration, while competitors spent three to five times more</span></div>
+    </div>
+    <div class="press">
+      <figure class="press-video"><video src="../assets/case/rmn/today-cash-back-day.mp4" poster="../assets/case/rmn/today-cash-back-day-poster.jpg" controls playsinline preload="none" aria-label="TODAY show segment on Cash Back Day by RetailMeNot"></video></figure>
+      <div class="press-copy"><span class="ch-label">As seen on TODAY</span><p>TODAY called it a <em>new consumer holiday</em><span class="period">.</span></p><p class="press-more">The next summer, our <em>Rebound with RetailMeNot</em> mega savings event landed on <a href="https://goodmorningamerica.com/video/71814893" target="_blank" rel="noopener">Good Morning America <svg class="ico" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4.5 11.5l7-7M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>.</p></div>
+    </div>
+    <div class="award"><span class="ch-label">Recognition</span><p>2015 Webby People’s Voice <span class="nw">Award<span class="period">.</span></span> <em>Best Shopping App</em></p></div>
+  </div></section>
+
 
   <section class="wrap media-hero">
     <figure class="spot hero-spot"><video src="../assets/case/rmn/spots/savings-are-everywhere.mp4" poster="../assets/case/rmn/spots/savings-are-everywhere.jpg" controls playsinline preload="metadata" aria-label="Savings Are Everywhere, RetailMeNot national OTT commercial"></video><figcaption><b>Savings Are Everywhere</b> · Saving money is kind of a big deal · National OTT campaign</figcaption></figure>
@@ -443,19 +459,6 @@
     <figure class="spot"><video src="../assets/case/rmn/spots/saving-on-prescriptions.mp4" poster="../assets/case/rmn/spots/saving-on-prescriptions.jpg" controls playsinline preload="none" aria-label="Saving on Prescriptions Is Kind of a Big Deal, RetailMeNot RxSaver commercial"></video><figcaption><b>Saving on Prescriptions Is Kind of a Big Deal</b> · Prescription savings with RxSaver</figcaption></figure>
   </section>
 
-  <section class="impact"><div class="wrap">
-    <div class="ch-label">The impact</div>
-    <div class="stats">
-      <div><b>~$2M</b><span>in revenue from Cash Back Day, the shopping holiday we created, now officially recognized by the National Day Calendar</span></div>
-      <div><b>+30%</b><span>engagement from the redesigned welcome email series</span></div>
-      <div><b>#1</b><span>in our category for holiday consideration, while competitors spent three to five times more</span></div>
-    </div>
-    <div class="press">
-      <figure class="press-video"><video src="../assets/case/rmn/today-cash-back-day.mp4" poster="../assets/case/rmn/today-cash-back-day-poster.jpg" controls playsinline preload="none" aria-label="TODAY show segment on Cash Back Day by RetailMeNot"></video></figure>
-      <div class="press-copy"><span class="ch-label">As seen on TODAY</span><p>TODAY called it a <em>new consumer holiday</em><span class="period">.</span></p><p class="press-more">The next summer, our <em>Rebound with RetailMeNot</em> mega savings event landed on <a href="https://goodmorningamerica.com/video/71814893" target="_blank" rel="noopener">Good Morning America <svg class="ico" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4.5 11.5l7-7M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>.</p></div>
-    </div>
-    <div class="award"><span class="ch-label">Recognition</span><p>2015 Webby People’s Voice <span class="nw">Award<span class="period">.</span></span> <em>Best Shopping App</em></p></div>
-  </div></section>
 
   <section class="wrap chapter">
     <div class="ch-label">The process</div>
@@ -629,6 +632,23 @@ document.querySelectorAll('.acc').forEach(function(b){var p=document.getElementB
   b.addEventListener('click',function(){var on=b.getAttribute('aria-expanded')!=='true';b.setAttribute('aria-expanded',on);if(on)p.removeAttribute('hidden');else{p.setAttribute('hidden','');if(b.getBoundingClientRect().top<0)b.scrollIntoView({block:'start'})}})});
 document.querySelectorAll('.more').forEach(function(b){var box=b.closest('section'),lab=b.querySelector('span'),t0=lab.textContent;
   b.addEventListener('click',function(){var on=b.getAttribute('aria-expanded')!=='true';b.setAttribute('aria-expanded',on);box.classList.toggle('open',on);lab.textContent=on?'Show less':t0;if(!on)box.scrollIntoView({block:'start'})})});
+})();
+</script>
+<script>
+(function(){
+  if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  var els=[].slice.call(document.querySelectorAll('.stats b'));
+  els.forEach(function(b){
+    var t=b.textContent, m=t.match(/[\d.,]+/); if(!m)return;
+    var raw=m[0], target=parseFloat(raw.replace(/,/g,'')), dec=(raw.split('.')[1]||'').length, pre=t.slice(0,m.index), post=t.slice(m.index+raw.length), comma=raw.indexOf(',')>-1;
+    b.dataset.final=t; b.style.minWidth=b.offsetWidth+'px';
+    function fmt(v){var s=v.toFixed(dec); if(comma){s=Number(s).toLocaleString('en-US',{minimumFractionDigits:dec,maximumFractionDigits:dec})} return pre+s+post}
+    b.textContent=fmt(0);
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;io.disconnect();var st=null,d=1400;
+      function step(ts){if(!st)st=ts;var k=Math.min(1,(ts-st)/d),ease=1-Math.pow(1-k,3);b.textContent=fmt(target*ease);if(k<1)requestAnimationFrame(step);else b.textContent=b.dataset.final}
+      requestAnimationFrame(step)})},{threshold:.4});
+    io.observe(b);
+  });
 })();
 </script>
 </body>
