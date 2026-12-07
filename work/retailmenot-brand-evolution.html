@@ -471,6 +471,55 @@
   .lightbox.tall img{max-height:none;width:min(1100px,94vw)}
 
   .lightbox.tall .lb-close,.lightbox.tall .lb-prev,.lightbox.tall .lb-next,.lightbox.tall .lb-count{position:fixed}
+
+  .social-grid{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:28px;max-width:900px}
+  .social-grid figure{margin:0;aspect-ratio:1;overflow:hidden;border-radius:8px}
+  .social-grid img{width:100%;height:100%;object-fit:cover;display:block;cursor:zoom-in}
+  .social-grid figcaption{display:none}
+  .growth-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:28px}
+  .growth-grid figure{margin:0;display:flex;flex-direction:column}
+  .growth-grid figure>img{width:100%;aspect-ratio:1;object-fit:contain;background:#f2eee7;border-radius:8px;padding:14px;cursor:zoom-in;box-sizing:border-box}
+  .growth-grid video{width:100%;aspect-ratio:1;display:block;background:#000;border-radius:8px;object-fit:cover}
+  .growth-grid figcaption{font-size:13px;color:var(--muted);margin-top:8px}
+  .growth-grid .more{display:none}.growth-grid.open .more{display:flex}
+  .more-wrap{margin-top:18px}
+  .more-btn{background:none;border:1px solid var(--line);border-radius:999px;padding:10px 20px;font:inherit;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#8e625b;cursor:pointer}
+  .more-btn:hover{background:#fff}
+  @media(max-width:800px){.social-grid{grid-template-columns:repeat(3,1fr);gap:6px}.growth-grid{grid-template-columns:1fr 1fr;gap:10px}}
+
+  .social-grid{max-width:none!important;grid-template-columns:repeat(3,minmax(0,300px))!important}
+  @media(max-width:800px){.social-grid{grid-template-columns:repeat(3,1fr)!important}}
+
+  .social-grid video{width:100%;height:100%;object-fit:cover;display:block}
+
+  .welcome-cards{grid-template-columns:repeat(2,minmax(0,300px))!important}
+  @media(max-width:800px){.welcome-cards{grid-template-columns:1fr 1fr!important}}
+
+  .ptrack .pcopy{width:460px}
+  .copyblock h4{font:400 24px/1.2 'DM Serif Display',serif;margin:0 0 12px}
+  .ptrack .copyblock p{font:400 14px/1.6 'DM Sans',sans-serif!important;color:#49524b;margin:0}
+  @media(max-width:800px){.ptrack .pcopy{width:84vw}}
+
+  .impact-note{grid-column:2;margin:18px 0 0;font-size:12.5px;color:rgba(250,248,244,.6)}
+  @media(max-width:800px){.impact-note{grid-column:auto}}
+
+  .bb-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:32px}
+  .bb-grid figure{margin:0;overflow:hidden;border-radius:10px;border:1px solid var(--line);background:#fff;aspect-ratio:16/9}
+  .bb-grid .bb-hero{grid-column:span 2;grid-row:span 2;border:0}
+  .bb-grid img{width:100%;height:100%;object-fit:cover;display:block;cursor:zoom-in;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+  .bb-grid figure:hover img{transform:scale(1.03)}
+  @media(max-width:800px){.bb-grid{grid-template-columns:1fr 1fr;gap:8px}.bb-grid .bb-hero{grid-column:1/-1;grid-row:auto}}
+
+  .welcome-cards{grid-template-columns:minmax(0,320px)!important}
+  .welcome-cards figure{aspect-ratio:auto!important;border:0!important;background:none!important;overflow:visible!important}
+  .welcome-cards img{aspect-ratio:4/5;object-fit:cover;object-position:top;border:1px solid var(--line);border-radius:10px;background:#fff}
+  .welcome-cards figcaption{font-size:13px;color:var(--muted);margin-top:8px}
+
+  .welcome-cards img{aspect-ratio:640/262!important}
+  .see-full{background:none;border:0;padding:0;margin-left:10px;font:inherit;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#8e625b;cursor:pointer}
+  .see-full:hover{text-decoration:underline}
+
+  .welcome-cards img{aspect-ratio:640/370!important}
 </style>
 </head>
 <body>
@@ -481,7 +530,7 @@
     <div class="hero-split"><div class="hero-copy">
     <div class="eyebrow">RetailMeNot / Brand evolution</div>
     <h1>Making saving<br>kind of a big <span class="nw">deal<span class="period">.</span></span></h1>
-    <p class="lede">RetailMeNot started as a utility: people came for a code and left. To become a true savings destination, it needed a personality people trusted and a reason to come back for the deals, the when, and the why. With sharp brand insights and my creative team, I built that personality from scratch, then carried it into the app, email, Cash Back, and the browser extension.</p>
+    <p class="lede">When I started at RetailMeNot, it was a tech start-up with a purely utilitarian site: people grabbed a code and left. To become a true savings destination, it needed a personality and a reason to come back time and time again. So we gave it one.</p>
     <p class="roleline"><span>Senior Copywriter → Creative Director</span><span>2011–2021</span><span>Copy, design, and video</span></p>
     </div><figure class="hero-img hero-vid"><video src="../assets/case/rmn/puppy-loop.mp4" poster="../assets/case/rmn/puppy-cash-back.jpg?v=3" muted loop playsinline autoplay aria-label="A puppy nosing a phone in RetailMeNot’s Cash Back commercial"></video></figure></div>
   </header>
@@ -490,9 +539,10 @@
     <div class="ch-label">The impact</div>
     <div class="stats">
       <div><b>#1</b><span>in our category for holiday consideration, while competitors spent three to five times more</span></div>
-      <div><b>Full refresh</b><span>of the brand across web, app, email, and browser extension</span></div>
-      <div><b>Webby</b><span>2015 People’s Voice Award, Best Shopping App</span></div>
+      <div><b>+60%</b><span>email click-through, growing our list to 5 million subscribers</span></div>
+      <div><b>+227%</b><span>growth in Deal Finder installs, reaching 1 million active users</span></div>
     </div>
+    <p class="impact-note">Email and Deal Finder results from the brand and product redesign we delivered with our Product Design team.</p>
   </div></section>
 
 
@@ -510,27 +560,19 @@
     <div class="ch-label">The voice and the look</div>
     <div class="ch-body">
       <h2>Friendly beats edgy when people trust you with their <span class="nw">money<span class="period">.</span></span></h2>
-      <p>When I joined, RetailMeNot was a tech start-up whose site did one thing: serve up coupon codes. The brand reached more than 700 million visits a year, but it spoke in a dozen different voices, some of them cynical. I created one voice and built the Brand Book around it: five personality traits, each with clear guardrails. We traded the sarcasm for warmth and wit, down to the UX writing across the site, app, email, and browser extension.</p>
-      <p>Then we built a look to match: bold color, playful illustration, and a sense of whimsy that was unmistakably ours, carried everywhere from the app to the inbox.</p>
+      <p>RetailMeNot reached more than 700 million visits a year, but it spoke in disparate voices. I created the Brand Book to give it one: a single voice with five personality traits and clear guardrails, paired with a look to match, from bold color and playful illustration to a whimsy that was unmistakably ours.</p>
     </div>
   </section>
-  <section class="wrap gallery slider bb-slider" style="--h:240px;--hm:180px" aria-label="Pages from the RetailMeNot Brand Book">
-      <figure><img src="../assets/case/rmn/brandbook-1.jpg" alt="Brand Book cover" loading="lazy"></figure>
-      <figure><img src="../assets/case/rmn/brandbook-14.jpg" alt="Brand Book page: Go to the mall without going broke" loading="lazy"></figure>
-      <figure><img src="../assets/case/rmn/brandbook-21.jpg" alt="Brand Book page: We’re here to make everyday life more affordable" loading="lazy"></figure>
-      <figure><img src="../assets/case/rmn/brandbook-25.jpg" alt="Brand Book page: Key Insight and Need" loading="lazy"></figure>
-      <figure><img src="../assets/case/rmn/brandbook-30.jpg" alt="Brand Book page: Our personality in five words" loading="lazy"></figure>
-      <figure><img src="../assets/case/rmn/brandbook-38.jpg" alt="Brand Book page: tone guardrails for each trait" loading="lazy"></figure>
-      <figure><img src="../assets/case/rmn/brandbook-41.jpg" alt="Brand Book page: copy examples" loading="lazy"></figure>
-      <figure><img src="../assets/case/rmn/brandbook-48.jpg" alt="Brand Book page: visual style examples" loading="lazy"></figure>
-      <figure><img src="../assets/case/rmn/illustration-style.jpg" alt="RetailMeNot illustration style: the script logo surrounded by colorful illustrated shopping icons on purple" loading="lazy"></figure>
+  <section class="wrap gallery bb-grid" aria-label="The RetailMeNot Brand Book">
+    <figure class="bb-hero"><img src="../assets/case/rmn/illustration-style.jpg" alt="RetailMeNot illustration style: the script logo surrounded by colorful illustrated shopping icons on purple" loading="lazy"></figure>
+    <figure><img src="../assets/case/rmn/brandbook-21.jpg" alt="Brand Book page: We’re here to make everyday life more affordable" loading="lazy"></figure>
+    <figure><img src="../assets/case/rmn/brandbook-30.jpg" alt="Brand Book page: our personality in five words, with what we are and what we are not" loading="lazy"></figure>
+    <figure><img src="../assets/case/rmn/brandbook-46.jpg" alt="Brand Book page: visual style guidelines, always and often" loading="lazy"></figure>
+    <figure><img src="../assets/case/rmn/brandbook-48.jpg" alt="Brand Book page: visual style examples" loading="lazy"></figure>
   </section>
-<section class="statband"><div class="wrap sb-one"><b>+30%</b><p>engagement from our redesigned welcome series. The old emails were all about us. The new ones led with a real deal for every shopper.</p></div></section>
+<section class="statband"><div class="wrap sb-one"><b>+30%</b><p>engagement from our redesigned welcome emails, one piece of a brand refresh across the site, app, email, and browser extension.</p></div></section>
   <section class="wrap gallery welcome-cards">
-      <figure><img src="../assets/case/rmn/welcome/welcome-1.jpg" alt="Welcome email 1: All the Savings You Need in One Place" loading="lazy"></figure>
-      <figure><img src="../assets/case/rmn/welcome/welcome-2.jpg" alt="Welcome email 2: Get Paid to Shop at the Stores You Love" loading="lazy"></figure>
-      <figure><img src="../assets/case/rmn/welcome/welcome-3.jpg" alt="Welcome email 3: Your Instant Coupon Finder" loading="lazy"></figure>
-      <figure><img src="../assets/case/rmn/welcome/welcome-4.jpg" alt="Welcome email 4: Smart Savings Wherever Life Takes You" loading="lazy"></figure>
+    <figure><img src="../assets/case/rmn/welcome/welcome-1-full.jpg" alt="RetailMeNot welcome email, in full: All the Savings You Need in One Place" loading="lazy"><figcaption>Welcome email 1 <button type="button" class="see-full" onclick="this.closest('figure').querySelector('img').click()">See the full email</button></figcaption></figure>
   </section>
 
   <section class="wrap chapter">
@@ -575,8 +617,6 @@
     <figure><img src="../assets/case/rmn/display/cbd19-today-only.gif" alt="Cash Back Day 2019 banner: It’s here, today only. Up to 20% back at 100s of retailers" loading="lazy"></figure>
     <figure><img src="../assets/case/rmn/display/cbd19-in-app.jpg" alt="Cash Back Day 2019 in-app banner: It’s national Cash Back Day, up to 20% back at 100s of retailers" loading="lazy"></figure>
     <figure><img src="../assets/case/rmn/display/cbd19-retailers.jpg" alt="Cash Back Day 2019 banner: It’s here, today only, with participating retailer logos" loading="lazy"></figure>
-    <figure><img src="../assets/case/rmn/display/cbd20-hero.jpg" alt="Cash Back Day 2020 hero art: a gift box bursting with cash, November 5 and 6, with retailer logos" loading="lazy"></figure>
-    <figure><img src="../assets/case/rmn/display/cbd20-push.jpg" alt="Cash Back Day 2020 push image: Shop now. Get paid later. Earn up to 20% back" loading="lazy"></figure>
   </section>
 
   <section class="wrap chapter">
@@ -587,16 +627,17 @@
     </div>
   </section>
   <section class="wrap process ptrack">
-    <div class="pstep"><div class="step-label">The insight</div><blockquote class="step-card insight">Back-to-school shopping is stressful, a hassle, and expensive for parents. They wish there were a simpler way to save on everything their kids need.</blockquote></div>
+    <div class="pstep pimg final"><div class="step-label">The final work</div><figure><img src="../assets/case/rmn/display/bts-school-spirit.gif" alt="Back-to-school ad: More School Spirit! Less School Spending." loading="lazy"></figure></div>
+    <div class="pstep pimg final"><div class="step-label">&nbsp;</div><figure><img src="../assets/case/rmn/display/bts-raise-your-hand.jpg" alt="Back-to-school ad: Raise Your Hand if You Want Easy Savings" loading="lazy"></figure></div>
+    <div class="pstep pimg final"><div class="step-label">&nbsp;</div><figure><img src="../assets/case/rmn/display/bts-genie.jpg" alt="Back-to-school ad for the Genie browser extension" loading="lazy"></figure></div>
+    <div class="pstep pimg"><div class="step-label">The winning design</div><figure class="won"><img src="../assets/case/rmn/process/design-drawn-to-savings.jpg" alt="Design direction Drawn to Savings: hand-drawn doodles over pencils on purple and yellow" loading="lazy"><figcaption>Drawn to Savings <span>Chosen</span><small>Quirky, playful, friendly</small></figcaption></figure></div>
+    <div class="pstep pcopy"><div class="step-label">The winning copy</div><div class="step-card copyblock"><h4>More School Spirit. Less School Spending.</h4><p>Back-to-school season is filled with fun for the kids and fond memories for you … but it’s also filled with expenses. Pop quiz: Who can help you easily save on school supplies, clothing and more? Answer: RetailMeNot! You may be out of school, but RetailMeNot is your trusty hall pass to easily saving money. With a deal-filled website, a super-easy-to-use app and the magical Genie browser extension, RetailMeNot takes the stress out of back-to-school shopping—and it makes saving money a lot easier than homework! School bus-sized deals on school supplies, books, clothing, dorm supplies, tech and more are so easy to find, you’ll want to put on your old uniform, stand up and lead a cheer! With RetailMeNot on your team this back-to-school season, you’ll do less school spending, leaving you with more time for that old school spirit!</p><small>Easy, nostalgic, reassuring, fun, energetic</small></div></div>
     <div class="pstep"><div class="step-label">Three copy ideas</div><ul class="step-card stories">
         <li>Super Smart Savings<small>Smart, welcoming, punny</small></li>
         <li class="won">More School Spirit. Less School Spending. <span>Chosen</span><small>Easy, nostalgic, energetic</small></li>
         <li>Pencil In Easy Savings<small>Fun, warm, school-supply nostalgia</small></li>
       </ul></div>
-    <div class="pstep pimg"><div class="step-label">The winning design</div><figure class="won"><img src="../assets/case/rmn/process/design-drawn-to-savings.jpg" alt="Design direction Drawn to Savings: hand-drawn doodles over pencils on purple and yellow" loading="lazy"><figcaption>Drawn to Savings <span>Chosen</span><small>Quirky, playful, friendly</small></figcaption></figure></div>
-    <div class="pstep pimg final"><div class="step-label">The final work</div><figure><img src="../assets/case/rmn/display/bts-school-spirit.gif" alt="Back-to-school ad: More School Spirit! Less School Spending." loading="lazy"></figure></div>
-    <div class="pstep pimg final"><div class="step-label">&nbsp;</div><figure><img src="../assets/case/rmn/display/bts-raise-your-hand.jpg" alt="Back-to-school ad: Raise Your Hand if You Want Easy Savings" loading="lazy"></figure></div>
-    <div class="pstep pimg final"><div class="step-label">&nbsp;</div><figure><img src="../assets/case/rmn/display/bts-genie.jpg" alt="Back-to-school ad for the Genie browser extension" loading="lazy"></figure></div>
+    <div class="pstep"><div class="step-label">The insight</div><blockquote class="step-card insight">Back-to-school shopping is stressful, a hassle, and expensive for parents. They wish there were a simpler way to save on everything their kids need.</blockquote></div>
   </section>
   <p class="wrap bb-hint ptrack-hint">Scroll for more <span aria-hidden="true">→</span></p>
 
@@ -604,17 +645,17 @@
     <div class="ch-label">Social</div>
     <div class="ch-body">
       <h2>A feed worth <span class="nw">following<span class="period">.</span></span></h2>
-      <p>On social, we wanted people to follow RetailMeNot for more than deals, so our team created recurring series with personalities of their own. <em>More Money to Play With</em> turned real bills and our signature R into small works of art. <em>Shopping Word of the Day</em> and <em>Wednesday Wisdom</em> gave people something to share, #RMNLife showed the people behind the brand, and <em>How We Deal at Home</em> kept us useful during quarantine.</p>
+      <p>On social, we wanted people to follow RetailMeNot for more than deals, so our team created recurring series with personalities of their own. <em>More Money to Play With</em> turned real bills and our signature R into small works of art. <em>Shopping Word of the Day</em> and <em>Wednesday Wisdom</em> gave people something to share, #RMNLife showed the people behind the brand, and we celebrated every mini holiday, from National Pretzel Day to National Ice Cream Day, because there was always a deal behind it.</p>
     </div>
   </section>
-  <section class="wrap gallery slider" style="--h:230px;--hm:180px">
+  <section class="wrap gallery social-grid">
     <figure><img src="../assets/case/rmn/social/mmtpw-dollars.jpg" alt="More Money to Play With: dollar bills drawn as shoppers" loading="lazy"></figure>
-    <figure><img src="../assets/case/rmn/social/r-earth-day.jpg" alt="Earth Day: the signature R made of succulents" loading="lazy"></figure>
+    <figure class="sg-vid"><video src="../assets/case/rmn/social/pretzel-day.mp4" poster="../assets/case/rmn/social/pretzel-day.jpg" muted loop playsinline autoplay aria-label="National Pretzel Day post: pretzels shaped like the RetailMeNot R"></video></figure>
     <figure><img src="../assets/case/rmn/social/rmnlife-team.jpg" alt="#RMNLife: the team at the RetailMeNot sign" loading="lazy"></figure>
     <figure><img src="../assets/case/rmn/social/word-of-the-day.jpg" alt="Shopping Word of the Day: FOMD, Fear of Missing Deals" loading="lazy"></figure>
-    <figure><img src="../assets/case/rmn/social/pride.jpg" alt="#RMNLife: the RetailMeNot team at Pride" loading="lazy"></figure>
+    <figure><img src="../assets/case/rmn/social/pride.jpg?v=2" alt="#RMNLife: the RetailMeNot team at Pride" loading="lazy"></figure>
+    <figure><img src="../assets/case/rmn/social/quote-not-a-quitter.jpg" alt="Wednesday Wisdom post: I could give up shopping, but I’m not a quitter. Literally, me." loading="lazy"></figure>
     <figure><img src="../assets/case/rmn/social/mmtpw-origami.jpg" alt="More Money to Play With: origami dollar tulips" loading="lazy"></figure>
-    <figure><img src="../assets/case/rmn/social/hwdah-dog-grooming.jpg" alt="How We Deal at Home: DIY dog grooming, starring my own dogs" loading="lazy"></figure>
     <figure><img src="../assets/case/rmn/social/r-lucky-penny.jpg" alt="Lucky Penny Day: the signature R made of pennies" loading="lazy"></figure>
     <figure><img src="../assets/case/rmn/social/ice-cream-day.jpg" alt="#RMNLife: celebrating National Ice Cream Day" loading="lazy"></figure>
   </section>
@@ -623,33 +664,34 @@
     <div class="ch-label">Growth marketing</div>
     <div class="ch-body">
       <h2>Wit earns the click. Deals close <span class="nw">it<span class="period">.</span></span></h2>
-      <p>Growth creative had to earn attention and action at the same time. My team built always-on app and acquisition campaigns, tested them constantly with our growth partners, and kept refreshing what worked. Holiday was our Super Bowl: a full suite of display, paid social, and app creative for every moment from Black Friday to after-holiday clearance.</p>
+      <p>Every ad was a test, from button color to illustration vs. photography to retailers vs. no retailers. Lifestyle photography made us look elevated in the feed, but showing the retailers people already loved drove more conversions. So we used both: lifestyle to build the brand, and retailers to close the deal. Holiday was our Super Bowl, with a full suite of display, paid social, and app creative from Black Friday to after-holiday clearance.</p>
     </div>
   </section>
-  <section class="wrap gallery slider" style="--h:230px;--hm:180px">
-    <figure><img src="../assets/case/rmn/celeb/mindy-display.gif" alt="Display ad: I'm getting hella deals and exclusive cash back, Mindy Kaling" loading="lazy"></figure>
-    <figure><img src="../assets/case/rmn/celeb/meghan-display.png" alt="Display ad: It's a game changer, Meghan Trainor" loading="lazy"></figure>
+  <section class="wrap growth-grid mixed">
+    <figure><img src="../assets/case/rmn/display/holiday-sleigh-of-hassle.jpg" alt="Display ad: Save yourself a sleigh full of hassle. Claim up to $30 back in 1 click." loading="lazy"></figure>
     <figure><img src="../assets/case/rmn/display/holiday-time-money-hassle.jpg" alt="Holiday ad: Save on time, money, hassle, everything." loading="lazy"></figure>
-    <figure><img src="../assets/case/rmn/display/holiday-time-is-money.jpg" alt="Display ad: Time is money. Save both this Black Friday!" loading="lazy"></figure>
-    <figure><img src="../assets/case/rmn/display/holiday-no-agita.jpg" alt="Display ad: No agita. Only fa-la-la-la-la." loading="lazy"></figure>
-    <figure><img src="../assets/case/rmn/display/holiday-cyber-week.jpg" alt="Display ad: Click, tap, press. Cyber Week is the best!" loading="lazy"></figure>
-    <figure><img src="../assets/case/rmn/display/buzzfeed-quote.jpg" alt="Paid social ad quoting BuzzFeed: Check RetailMeNot before you buy anything." loading="lazy"></figure>
-    <figure><img src="../assets/case/rmn/display/bf-get-ready.jpg" alt="Display ad: Get ready for Black Friday. Deals up to 75% off start early." loading="lazy"></figure>
-    <figure><img src="../assets/case/rmn/display/black-friday-20-in-20.gif" alt="Animated display ad: Black Friday deals. Less dealing with 2020, more saving $20 in 20 seconds." loading="lazy"></figure>
-    <figure><img src="../assets/case/rmn/display/creature-stirring.gif" alt="Animated display ad: Cyber Week Steals. Not a creature was stirring, except for your mouse." loading="lazy"></figure>
-    <figure><img src="../assets/case/rmn/display/cyber-monday-banner.gif" alt="Animated banner: Happy Cyber Monday! The deals are on." loading="lazy"></figure>
-    <figure><img src="../assets/case/rmn/display/savings-greetings.jpg" alt="Display ad: Savings Greetings. Up to 75% off." loading="lazy"></figure>
-    <figure><img src="../assets/case/rmn/display/ad45.jpg" alt="Paid social ad: Less bah humbug. More savings greetings." loading="lazy"></figure>
-    <figure><img src="../assets/case/rmn/display/fa-la-deals.jpg" alt="Display ad: Tis the season for fa-la-la-la-la-ing amazing deals." loading="lazy"></figure>
-    <figure><img src="../assets/case/rmn/display/last-minute.gif" alt="Animated display ad: There’s still time to save. Last-minute gift deals up to 75% off." loading="lazy"></figure>
-    <figure><img src="../assets/case/rmn/display/home-for-the-holideals.jpg" alt="Display ad: Your home for the HoliDEALS. Save up to 75% on last-minute gifts." loading="lazy"></figure>
-    <figure><img src="../assets/case/rmn/display/run-rudolph.jpg" alt="Display ad: Run, run, Rudolph. There’s no time to save like the present." loading="lazy"></figure>
-    <figure><img src="../assets/case/rmn/display/good-buy-2020.jpg" alt="Display ad: End of year clearance. Say goodbye to 2020 and good buy to deals up to 70% off." loading="lazy"></figure>
-    <figure><img src="../assets/case/rmn/savings-wonderland.jpg" alt="Savings Wonderland: a RetailMeNot holiday infographic laid out as a board game" loading="lazy"></figure>
-    <figure><img src="../assets/case/rmn/paid-app-ad.jpg" alt="RetailMeNot app ad: We pay $170,000 in cash back to app users every month" loading="lazy"></figure>
-    <figure><img src="../assets/case/rmn/app-store-crop.jpg" alt="RetailMeNot app store screens" loading="lazy"></figure>
+    <figure><video src="../assets/case/rmn/celeb/mindy.mp4" poster="../assets/case/rmn/celeb/mindy.jpg" controls playsinline preload="none" aria-label="Mindy Kaling for RetailMeNot Deal Finder"></video><figcaption><b>Mindy Kaling</b> · 5-second cutdown for Meta</figcaption></figure>
+    <figure><video src="../assets/case/rmn/celeb/meghan.mp4" poster="../assets/case/rmn/celeb/meghan.jpg" controls playsinline preload="none" aria-label="Meghan Trainor for RetailMeNot Deal Finder"></video><figcaption><b>Meghan Trainor</b> · 5-second cutdown for Meta</figcaption></figure>
+    <figure class="more"><img src="../assets/case/rmn/celeb/mindy-display.gif" alt="Display ad: I'm getting hella deals and exclusive cash back, Mindy Kaling" loading="lazy"></figure>
+    <figure class="more"><img src="../assets/case/rmn/celeb/meghan-display.png" alt="Display ad: It's a game changer, Meghan Trainor" loading="lazy"></figure>
+    <figure class="more"><img src="../assets/case/rmn/display/buzzfeed-purple.jpg" alt="Display ad: Check RetailMeNot before you buy ANYTHING. BuzzFeed" loading="lazy"></figure>
+    <figure class="more"><img src="../assets/case/rmn/display/yours-for-the-saving.gif" alt="Animated holiday ad: dollar bills float around the RetailMeNot logo and Yours for the Saving tagline" loading="lazy"></figure>
+    <figure class="more"><img src="../assets/case/rmn/display/savings-greetings.jpg" alt="Display ad: Savings Greetings. Up to 75% off." loading="lazy"></figure>
+    <figure class="more"><img src="../assets/case/rmn/display/fa-la-deals.jpg" alt="Display ad: Tis the season for fa-la-la-la-la-ing amazing deals." loading="lazy"></figure>
+    <figure class="more"><img src="../assets/case/rmn/display/run-rudolph.jpg" alt="Display ad: Run, run, Rudolph. There’s no time to save like the present." loading="lazy"></figure>
+    <figure class="more"><img src="../assets/case/rmn/display/ad45.jpg" alt="Paid social ad: Less bah humbug. More savings greetings." loading="lazy"></figure>
+    <figure class="more"><img src="../assets/case/rmn/display/ad48.jpg" alt="Display ad: Worry less. Spend less. Contact-less gifts up to 75% off" loading="lazy"></figure>
+    <figure class="more"><img src="../assets/case/rmn/display/home-for-the-holideals.jpg" alt="Display ad: Your home for the HoliDEALS. Save up to 75% on last-minute gifts." loading="lazy"></figure>
+    <figure class="more"><img src="../assets/case/rmn/display/black-friday-20-in-20.gif" alt="Animated display ad: Black Friday deals. Less dealing with 2020, more saving $20 in 20 seconds." loading="lazy"></figure>
+    <figure class="more"><img src="../assets/case/rmn/display/bf-get-ready.jpg" alt="Display ad: Get ready for Black Friday. Deals up to 75% off start early." loading="lazy"></figure>
+    <figure class="more"><img src="../assets/case/rmn/display/cyber-monday-banner.gif" alt="Animated banner: Happy Cyber Monday! The deals are on." loading="lazy"></figure>
+    <figure class="more"><img src="../assets/case/rmn/display/last-minute.gif" alt="Animated display ad: There’s still time to save. Last-minute gift deals up to 75% off." loading="lazy"></figure>
+    <figure class="more"><img src="../assets/case/rmn/savings-wonderland.jpg" alt="Savings Wonderland: a RetailMeNot holiday infographic laid out as a board game" loading="lazy"></figure>
+    <figure class="more"><img src="../assets/case/rmn/paid-app-ad.jpg" alt="RetailMeNot app ad: We pay $170,000 in cash back to app users every month" loading="lazy"></figure>
+    <figure class="more"><img src="../assets/case/rmn/app-store-crop.jpg" alt="RetailMeNot app store screens" loading="lazy"></figure>
+    <figure class="more"><img src="../assets/case/rmn/display/good-buy-2020.jpg" alt="Display ad: End of year clearance. Say goodbye to 2020 and good buy to deals up to 70% off." loading="lazy"></figure>
   </section>
-
+  <div class="wrap more-wrap"><button type="button" class="more-btn" aria-expanded="false">+ View more ads</button></div>
   <section class="wrap next">
     <span class="eyebrow">Next story</span>
     <a href="content-studio.html">Making the case for <span class="nw">creativity<span class="period">.</span></span> <svg class="ico" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2.5 8h11M9 3.5L13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
@@ -733,6 +775,7 @@ document.querySelectorAll('.more').forEach(function(b){var box=b.closest('sectio
   });
 })();
 </script>
+<script>(function(){var b=document.querySelector('.more-btn'),g=document.querySelector('.growth-grid');if(!b||!g)return;b.addEventListener('click',function(){var on=g.classList.toggle('open');b.setAttribute('aria-expanded',on);b.textContent=on?'− Show fewer':'+ View more ads';if(!on)g.scrollIntoView({behavior:'smooth',block:'start'})})})();</script>
 <!--km-shared-->
 <style>
 .menu-btn{display:none;background:none;border:0;padding:10px;margin-right:-10px;cursor:pointer;color:var(--ink,#262A27)}
