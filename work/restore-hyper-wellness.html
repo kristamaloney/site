@@ -495,6 +495,11 @@
   @media(prefers-reduced-motion:reduce){.hero-img img,.hero-img video,.hero-copy>*{animation:none}}
 
   .nwm-grid > figure > img{cursor:zoom-in}
+
+  .nwm-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:40px}
+  .nwm-row figure{margin:0}.nwm-row img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;border-radius:12px;cursor:zoom-in}
+  @media(max-width:800px){.nwm-row{grid-template-columns:1fr 1fr;gap:10px}}
+  @media(min-width:801px){.impact .stats{grid-template-columns:repeat(4,minmax(0,1fr))!important}}
 </style>
 </head>
 <body>
@@ -514,6 +519,7 @@
       <div><b>$3.7M</b><span>in promo revenue during National Wellness Month 2024, supported by 150+ pieces of creative</span></div>
       <div><b>+155%</b><span>blog clicks in a single quarter, moving from page 2 to page 1</span></div>
       <div><b>+674%</b><span>more Google AI citations, during our content program</span></div>
+      <div><b>$4.2M+</b><span>in holiday campaign revenue in 2024, up from $3M in 2022</span></div>
     </div>
   </div></section>
 
@@ -530,29 +536,20 @@
       <figure class="pg-land"><img src="../assets/case/restore/gallery/redlight-wide.jpg?v=2" alt="Red Light Therapy: a woman with eyes closed, framed by two glowing red light panels" loading="lazy" style="object-position:50% 35%"></figure>
       <figure class="pg-land"><img src="../assets/case/restore/gallery/sauna-close.jpg" alt="Infrared Sauna: a close-up of a woman in a towel, her skin glowing with warmth" loading="lazy" style="object-position:50% 10%"></figure>
     </div>
-    <div class="pg-row pg-four">
-      <figure><img src="../assets/case/restore/gallery/redlight-man.jpg" alt="Red Light Therapy: a man in silhouette, his back lit red beside the light panels" loading="lazy"></figure>
-      <figure><img src="../assets/case/restore/gallery/iv-chair.jpg" alt="IV Therapy: a woman relaxing in a lounge chair by the window, eyes closed, mid-drip" loading="lazy"></figure>
-      <figure><img src="../assets/case/restore/redlight-2026.jpg" alt="Red Light Therapy: a woman in profile, lit in deep red" loading="lazy"></figure>
-      <figure><img src="../assets/case/restore/gallery/cryo-man.jpg" alt="Cryotherapy: a smiling man in a beanie and gloves stepping out of the chamber through the vapor" loading="lazy" style="object-position:55% 30%"></figure>
-    </div>
   </section>
 
   <section class="wrap chapter">
     <div class="ch-label">Brand moments</div>
     <div class="ch-body">
       <h2>Owning National Wellness <span class="nw">Month<span class="period">.</span></span></h2>
-      <p>Competitors treated National Wellness Month as a blog topic. I saw a moment Restore could own. In 2024, our team delivered 150+ pieces of creative across every channel for a $3.7M promo month. We’ve reinvented it every year since. In 2026, the idea was Know Your Numbers.</p>
+      <p>Competitors treated National Wellness Month as nothing more than a blog topic. I saw a moment Restore could own. In 2024, our team delivered 150+ pieces of creative across every channel for a $3.7M promo month. We’ve reinvented it every year since. In 2026, we centered it on Know Your Numbers: a reason to discover what your body needs, from the inside out.</p>
     </div>
   </section>
-  <section class="wrap nwm emails-ba">
-    <figure class="nwm-mob"><div class="pframe"><div class="pscroll" tabindex="0" aria-label="Scrollable mobile landing page"><img src="../assets/case/restore/nwm/kyn-landing-mobile.jpg?v=2" alt="National Wellness Month 2026 landing page on mobile: Celebrate National Wellness Month With Us, and the Know Your Numbers offer" loading="lazy"></div></div><figcaption>The landing page, built mobile-first. Scroll it.</figcaption></figure>
-    <div class="nwm-grid">
-      <figure><img src="../assets/case/restore/nwm/kyn-numbers.jpg" alt="Social carousel: Know Your Numbers, a woman stretching in red light with blurred numbers behind her" loading="lazy"></figure>
-      <figure><img src="../assets/case/restore/nwm/kyn-offer.jpg?v=2" alt="Social carousel: first-time clients get a body composition scan, consultation, and Core Therapy free" loading="lazy"></figure>
-      <figure><img src="../assets/case/restore/nwm/kyn-last-chance.jpg" alt="Social post: Final days to claim. Get a clearer picture of your health." loading="lazy"></figure>
-      <figure><button type="button" class="mail" aria-label="View full email"><span class="mthumb"><img src="../assets/case/restore/nwm/kyn-email-thumb.jpg?v=5" data-full="../assets/case/restore/nwm/kyn-email.jpg?v=4" alt="Know Your Numbers email: Meet the numbers you’ve been missing" loading="lazy"></span><span class="mail-more">View full email</span></button></figure>
-    </div>
+  <section class="wrap nwm-row">
+    <figure><img src="../assets/case/restore/nwm/kyn-numbers.jpg" alt="Social carousel: Know Your Numbers, a woman stretching in red light with blurred numbers behind her" loading="lazy"></figure>
+    <figure><img src="../assets/case/restore/nwm/kyn-offer.jpg?v=2" alt="Social carousel: first-time clients get a body composition scan, consultation, and Core Therapy free" loading="lazy"></figure>
+    <figure><img src="../assets/case/restore/nwm/kyn-clearer-picture.jpg" alt="Social post: Get a clearer picture of your health from the inside out" loading="lazy"></figure>
+    <figure><img src="../assets/case/restore/nwm/kyn-last-chance.jpg" alt="Social post: Final days to claim. Get a clearer picture of your health." loading="lazy"></figure>
   </section>
 
   <section class="wrap chapter">
@@ -586,7 +583,7 @@
     <div class="ch-label">Lifecycle</div>
     <div class="ch-body">
       <h2>Emails worth <span class="nw">opening<span class="period">.</span></span></h2>
-      <p>A discount alone isn’t a reason to open an email. So every promotion leads with something worth knowing first: what the therapy does, who it’s for, and why it matters right now. The offer comes second. We send 6+ promotional emails a month, from national campaigns to local studio emails.</p>
+      <p>A discount gets attention. A reason gets the booking. So no offer goes out on its own: every email pairs it with what the therapy does, who it’s for, and why it matters now.</p>
     </div>
   </section>
   <section class="wrap emails-ba mail-row">
@@ -600,7 +597,7 @@
     <div class="ch-label">Content</div>
     <div class="ch-body">
       <h2>Expert-led content that search and AI <span class="nw">trust<span class="period">.</span></span></h2>
-      <p>In wellness, credibility is everything. So we built our content strategy around our Chief Science Officer, putting real medical expertise behind every article. To scale that authority, I brought in a search and AI-search specialist. In one quarter, we moved from page 2 to page 1 and became a source Google, ChatGPT, and Gemini cite far more often.</p>
+      <p>In wellness, credibility is everything. Our content program was already strong, but it really took off when we put our Chief Science Officer, Dr. Rachele, at the center of it. I brought in a search and AI-search specialist, who helped us see that <a href="https://www.restore.com/restore-labs" target="_blank" rel="noopener">our own research</a> was our edge. In one quarter, we moved from page 2 to page 1 and became a source Google, ChatGPT, and Gemini cite far more often.</p>
     </div>
   </section>
   <section class="wrap expert">
@@ -621,7 +618,7 @@
     <div class="ch-label">Know More, Do More</div>
     <div class="ch-body">
       <h3 class="sub-h">From articles to a content platform<span class="period">.</span></h3>
-      <p>That expert content grew into a full platform we called Know More, Do More: a weekly newsletter, monthly Members-Only Nights with our experts, the blog, and a print magazine, published in 2024 and 2025 for clients to read in studio. The newsletter reached click-through rates as high as 3.19%.</p>
+      <p>Our content was never just a search play. It was a full platform we called Know More, Do More: a weekly newsletter, monthly Members-Only Nights led by our experts, the blog, and a print magazine our clients read in studio. The newsletter reached click-through rates as high as 3.19%.</p>
     </div>
   </section>
   <section class="wrap emails-ba mail-row newsletters">
@@ -671,7 +668,7 @@ document.querySelectorAll('.video[data-yt] a').forEach(function(a){
 <script>
 (function(){
   var lb=document.querySelector('.lightbox'),big=lb.querySelector('img'),cnt=lb.querySelector('.lb-count'),prev=lb.querySelector('.lb-prev'),next=lb.querySelector('.lb-next'),group=[],idx=0,last;
-  var sel='.photo-gallery img, .nwm-grid > figure > img, .gallery figure img, .artifact img, figure.ad img, figure.loop video';var vid=lb.querySelector('.lb-video');
+  var sel='.photo-gallery img, .nwm-row img, .gallery figure img, .artifact img, figure.ad img, figure.loop video';var vid=lb.querySelector('.lb-video');
   function groupOf(img){if(img.closest('.gallery.team'))return [].slice.call(document.querySelectorAll('.gallery.team img'));var box=img.closest('.panel')||img.closest('section');return [].slice.call(box.querySelectorAll(sel))}
   function render(){var i=group[idx];var isV=i.tagName==='VIDEO';big.hidden=isV;vid.hidden=!isV;if(isV){vid.src=i.currentSrc||i.src;vid.play().catch(function(){})}else{vid.pause();big.src=i.currentSrc||i.src;big.alt=i.alt;}var many=group.length>1;prev.hidden=next.hidden=cnt.hidden=!many;cnt.textContent=(idx+1)+' / '+group.length}
   function open(img){last=img;group=groupOf(img);idx=group.indexOf(img);render();lb.classList.add('open');document.body.style.overflow='hidden';lb.querySelector('.lb-close').focus()}

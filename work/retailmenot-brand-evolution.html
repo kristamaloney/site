@@ -543,6 +543,20 @@
 
   .growth-grid{display:block!important}
   .gg-top .gt-v video{width:100%;display:block;border-radius:8px;object-fit:cover;background:#000}
+
+  .growth-row{margin-top:28px}
+  .growth-row figcaption{display:none}
+  .growth-row img{cursor:zoom-in}
+  .growth-row video{cursor:zoom-in}
+
+  .growth-row{display:flex;gap:14px;align-items:flex-start}
+  .growth-row figure{margin:0;min-width:0}
+  .growth-row figure:nth-child(1),.growth-row figure:nth-child(2){flex:1 1 0}
+  .growth-row figure:nth-child(3),.growth-row figure:nth-child(4){flex:1.913 1 0}
+  .growth-row figure:nth-child(5){flex:2 1 0}
+  .growth-row img,.growth-row video{width:100%;height:auto;display:block;border-radius:8px}
+  .growth-row video{aspect-ratio:1;object-fit:cover;background:#000}
+  @media(max-width:800px){.growth-row{flex-wrap:wrap}.growth-row figure:nth-child(1),.growth-row figure:nth-child(2){flex:1 1 40%}.growth-row figure:nth-child(n+3){flex:1 1 100%}}
 </style>
 </head>
 <body>
@@ -689,35 +703,13 @@
       <p>Every ad was a test: illustration vs. photography, retailers vs. none, percent vs. dollars off, even button color. Lifestyle photography looked elevated in the feed, but playful illustration drove more conversions, especially when we showed retailers. So we used both: lifestyle to build the brand, and illustration to close the deal. Holiday was our Super Bowl, with display, paid social, and app creative from Black Friday to after-holiday clearance.</p>
     </div>
   </section>
-  <section class="wrap growth-grid mixed">
-    <div class="gg-top">
-      <figure class="gt-v"><video src="../assets/case/rmn/celeb/mindy.mp4" poster="../assets/case/rmn/celeb/mindy.jpg" controls playsinline preload="none" aria-label="Mindy Kaling for RetailMeNot Deal Finder"></video><figcaption><b>Mindy Kaling</b> · 5-second cutdown for Meta</figcaption></figure>
-      <figure class="gt-v"><video src="../assets/case/rmn/celeb/meghan.mp4" poster="../assets/case/rmn/celeb/meghan.jpg" controls playsinline preload="none" aria-label="Meghan Trainor for RetailMeNot Deal Finder"></video><figcaption><b>Meghan Trainor</b> · 5-second cutdown for Meta</figcaption></figure>
-      <figure class="gt-w"><img src="../assets/case/rmn/display/holiday-sleigh-of-hassle.jpg" alt="Display ad: Save yourself a sleigh full of hassle. Claim up to $30 back in 1 click." loading="lazy"></figure>
-      <figure class="gt-w2"><img src="../assets/case/rmn/display/holiday-time-money-hassle.jpg" alt="Holiday ad: Save on time, money, hassle, everything." loading="lazy"></figure>
-      <figure class="gt-w"><img src="../assets/case/rmn/display/buzzfeed-purple.jpg" alt="Display ad: Check RetailMeNot before you buy ANYTHING. BuzzFeed" loading="lazy"></figure>
-    </div>
-    <div class="gg-more">
-      <figure><img src="../assets/case/rmn/celeb/mindy-display.gif" alt="Display ad: I'm getting hella deals and exclusive cash back, Mindy Kaling" loading="lazy"></figure>
-      <figure><img src="../assets/case/rmn/celeb/meghan-display.png" alt="Display ad: It's a game changer, Meghan Trainor" loading="lazy"></figure>
-      <figure><img src="../assets/case/rmn/display/yours-for-the-saving.gif" alt="Animated holiday ad: dollar bills float around the RetailMeNot logo and Yours for the Saving tagline" loading="lazy"></figure>
-      <figure><img src="../assets/case/rmn/display/savings-greetings.jpg" alt="Display ad: Savings Greetings. Up to 75% off." loading="lazy"></figure>
-      <figure><img src="../assets/case/rmn/display/fa-la-deals.jpg" alt="Display ad: Tis the season for fa-la-la-la-la-ing amazing deals." loading="lazy"></figure>
-      <figure><img src="../assets/case/rmn/display/run-rudolph.jpg" alt="Display ad: Run, run, Rudolph. There’s no time to save like the present." loading="lazy"></figure>
-      <figure><img src="../assets/case/rmn/display/ad45.jpg" alt="Paid social ad: Less bah humbug. More savings greetings." loading="lazy"></figure>
-      <figure><img src="../assets/case/rmn/display/ad48.jpg" alt="Display ad: Worry less. Spend less. Contact-less gifts up to 75% off" loading="lazy"></figure>
-      <figure><img src="../assets/case/rmn/display/home-for-the-holideals.jpg" alt="Display ad: Your home for the HoliDEALS. Save up to 75% on last-minute gifts." loading="lazy"></figure>
-      <figure><img src="../assets/case/rmn/display/black-friday-20-in-20.gif" alt="Animated display ad: Black Friday deals. Less dealing with 2020, more saving $20 in 20 seconds." loading="lazy"></figure>
-      <figure><img src="../assets/case/rmn/display/bf-get-ready.jpg" alt="Display ad: Get ready for Black Friday. Deals up to 75% off start early." loading="lazy"></figure>
-      <figure><img src="../assets/case/rmn/display/cyber-monday-banner.gif" alt="Animated banner: Happy Cyber Monday! The deals are on." loading="lazy"></figure>
-      <figure><img src="../assets/case/rmn/display/last-minute.gif" alt="Animated display ad: There’s still time to save. Last-minute gift deals up to 75% off." loading="lazy"></figure>
-      <figure><img src="../assets/case/rmn/savings-wonderland.jpg" alt="Savings Wonderland: a RetailMeNot holiday infographic laid out as a board game" loading="lazy"></figure>
-      <figure><img src="../assets/case/rmn/paid-app-ad.jpg" alt="RetailMeNot app ad: We pay $170,000 in cash back to app users every month" loading="lazy"></figure>
-      <figure><img src="../assets/case/rmn/app-store-crop.jpg" alt="RetailMeNot app store screens" loading="lazy"></figure>
-      <figure><img src="../assets/case/rmn/display/good-buy-2020.jpg" alt="Display ad: End of year clearance. Say goodbye to 2020 and good buy to deals up to 70% off." loading="lazy"></figure>
-    </div>
+  <section class="wrap growth-row mixed">
+    <figure><video src="../assets/case/rmn/celeb/mindy.mp4" poster="../assets/case/rmn/celeb/mindy.jpg" controls playsinline preload="none" aria-label="Mindy Kaling for RetailMeNot Deal Finder"></video><figcaption><b>Mindy Kaling</b> · 5-second cutdown for Meta</figcaption></figure>
+    <figure><video src="../assets/case/rmn/celeb/meghan.mp4" poster="../assets/case/rmn/celeb/meghan.jpg" controls playsinline preload="none" aria-label="Meghan Trainor for RetailMeNot Deal Finder"></video><figcaption><b>Meghan Trainor</b> · 5-second cutdown for Meta</figcaption></figure>
+    <figure><img src="../assets/case/rmn/display/holiday-sleigh-of-hassle.jpg" alt="Display ad: Save yourself a sleigh full of hassle. Claim up to $30 back in 1 click." loading="lazy"></figure>
+    <figure><img src="../assets/case/rmn/display/holiday-time-money-hassle.jpg" alt="Holiday ad: Save on time, money, hassle, everything." loading="lazy"></figure>
+    <figure><img src="../assets/case/rmn/display/buzzfeed-purple.jpg?v=3" alt="Display ad: Check RetailMeNot before you buy ANYTHING. BuzzFeed" loading="lazy"></figure>
   </section>
-  <div class="wrap more-wrap"><button type="button" class="more-btn" aria-expanded="false">+ View more ads</button></div>
   <section class="wrap next">
     <span class="eyebrow">Next story</span>
     <a href="content-studio.html">Making the case for <span class="nw">creativity<span class="period">.</span></span> <svg class="ico" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2.5 8h11M9 3.5L13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
