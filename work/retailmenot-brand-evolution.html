@@ -521,8 +521,8 @@
 
   .welcome-cards img{aspect-ratio:640/370!important}
 
-  .social-grid{grid-template-columns:repeat(4,minmax(0,230px))!important}
-  @media(max-width:800px){.social-grid{grid-template-columns:repeat(2,1fr)!important}}
+  .social-grid{grid-template-columns:repeat(3,minmax(0,300px))!important}
+  @media(max-width:800px){.social-grid{grid-template-columns:repeat(3,1fr)!important}}
   .copyblock{position:relative;max-height:330px;overflow:hidden}
   .copyblock::after{content:"";position:absolute;left:0;right:0;bottom:0;height:80px;background:linear-gradient(rgba(242,238,231,0),#f2eee7);pointer-events:none}
   .copyblock.open{max-height:none}.copyblock.open::after{display:none}
@@ -552,11 +552,16 @@
   .growth-row{display:flex;gap:14px;align-items:flex-start}
   .growth-row figure{margin:0;min-width:0}
   .growth-row figure:nth-child(1),.growth-row figure:nth-child(2){flex:1 1 0}
-  .growth-row figure:nth-child(3),.growth-row figure:nth-child(4){flex:1.913 1 0}
-  .growth-row figure:nth-child(5){flex:2 1 0}
+  .growth-row figure:nth-child(3){flex:1.913 1 0}
+  .growth-row figure:nth-child(4){flex:1.913 1 0}.growth-row figure:nth-child(5){flex:1.333 1 0}
   .growth-row img,.growth-row video{width:100%;height:auto;display:block;border-radius:8px}
   .growth-row video{aspect-ratio:1;object-fit:cover;background:#000}
   @media(max-width:800px){.growth-row{flex-wrap:wrap}.growth-row figure:nth-child(1),.growth-row figure:nth-child(2){flex:1 1 40%}.growth-row figure:nth-child(n+3){flex:1 1 100%}}
+  .sw-block{display:grid!important;grid-template-columns:minmax(0,300px) minmax(0,420px);gap:32px;align-items:center;margin-top:40px}
+  .sw-card{margin:0}.sw-card img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top;border-radius:10px;display:block;cursor:zoom-in}
+  .sw-card figcaption{font-size:13px;color:var(--muted);margin-top:8px}
+  .sw-note{font-size:17px;line-height:1.7;color:#3d453f;margin:0}
+  @media(max-width:800px){.sw-block{grid-template-columns:1fr;gap:16px}.sw-card{max-width:300px}}
 </style>
 </head>
 <body>
@@ -689,18 +694,19 @@
     <figure><img src="../assets/case/rmn/social/mmtpw-dollars.jpg" alt="More Money to Play With: dollar bills drawn as shoppers" loading="lazy"></figure>
     <figure class="sg-vid"><video src="../assets/case/rmn/social/pretzel-day.mp4" poster="../assets/case/rmn/social/pretzel-day.jpg" muted loop playsinline autoplay aria-label="National Pretzel Day post: pretzels shaped like the RetailMeNot R"></video></figure>
     <figure><img src="../assets/case/rmn/social/rmnlife-team.jpg" alt="#RMNLife: the team at the RetailMeNot sign" loading="lazy"></figure>
+    <figure><img src="../assets/case/rmn/social/ice-cream-day.jpg" alt="#RMNLife: celebrating National Ice Cream Day" loading="lazy"></figure>
     <figure><img src="../assets/case/rmn/social/word-of-the-day.jpg" alt="Shopping Word of the Day: FOMD, Fear of Missing Deals" loading="lazy"></figure>
+    <figure><img src="../assets/case/rmn/social/r-earth-day.jpg" alt="Earth Day: the signature R made of succulents" loading="lazy"></figure>
+    <figure><img src="../assets/case/rmn/social/r-lucky-penny.jpg" alt="Lucky Penny Day: the signature R made of pennies" loading="lazy"></figure>
     <figure><img src="../assets/case/rmn/social/pride.jpg?v=2" alt="#RMNLife: the RetailMeNot team at Pride" loading="lazy"></figure>
     <figure><img src="../assets/case/rmn/social/quote-not-a-quitter.jpg" alt="Wednesday Wisdom post: I could give up shopping, but I’m not a quitter. Literally, me." loading="lazy"></figure>
-    <figure><img src="../assets/case/rmn/social/r-lucky-penny.jpg" alt="Lucky Penny Day: the signature R made of pennies" loading="lazy"></figure>
-    <figure><img src="../assets/case/rmn/social/ice-cream-day.jpg" alt="#RMNLife: celebrating National Ice Cream Day" loading="lazy"></figure>
   </section>
 
   <section class="wrap chapter">
     <div class="ch-label">Growth marketing</div>
     <div class="ch-body">
       <h2>Wit earns the click. Deals close <span class="nw">it<span class="period">.</span></span></h2>
-      <p>Every ad was a test: illustration vs. photography, retailers vs. none, percent vs. dollars off, even button color. Lifestyle photography looked elevated in the feed, but playful illustration drove more conversions, especially when we showed retailers. So we used both: lifestyle to build the brand, and illustration to close the deal. Holiday was our Super Bowl, with display, paid social, and app creative from Black Friday to after-holiday clearance.</p>
+      <p>Holiday was our Super Bowl, so we planned for the whole funnel. Up top, celebrity video made RetailMeNot the first place to check. At the bottom, deal-driven display and app ads turned that intent into savings, from Black Friday to after-holiday clearance. Every ad was a test, and what won shaped the next round.</p>
     </div>
   </section>
   <section class="wrap growth-row mixed">
@@ -708,7 +714,11 @@
     <figure><video src="../assets/case/rmn/celeb/meghan.mp4" poster="../assets/case/rmn/celeb/meghan.jpg" controls playsinline preload="none" aria-label="Meghan Trainor for RetailMeNot Deal Finder"></video><figcaption><b>Meghan Trainor</b> · 5-second cutdown for Meta</figcaption></figure>
     <figure><img src="../assets/case/rmn/display/holiday-sleigh-of-hassle.jpg" alt="Display ad: Save yourself a sleigh full of hassle. Claim up to $30 back in 1 click." loading="lazy"></figure>
     <figure><img src="../assets/case/rmn/display/holiday-time-money-hassle.jpg" alt="Holiday ad: Save on time, money, hassle, everything." loading="lazy"></figure>
-    <figure><img src="../assets/case/rmn/display/buzzfeed-purple.jpg?v=3" alt="Display ad: Check RetailMeNot before you buy ANYTHING. BuzzFeed" loading="lazy"></figure>
+    <figure><img src="../assets/case/rmn/display/run-rudolph.jpg" alt="Holiday display ad: Run, Run, Rudolph. There’s no time to save like the PRESENT." loading="lazy"></figure>
+  </section>
+  <section class="wrap gallery sw-block">
+    <figure class="sw-card"><img src="../assets/case/rmn/savings-wonderland.jpg" alt="Savings Wonderland: a holiday board game that turns every way to save with RetailMeNot into a stop, from Coupon Code Cave to Cash Back Castle" loading="lazy"><figcaption><b>Savings Wonderland</b> · our holiday guide to saving, turned into a board game</figcaption></figure>
+    <p class="sw-note">Wit didn’t stop at ads. For the holidays, we turned every way to save into a stop on a board game, from Coupon Code Cave to Cash Back Castle.</p>
   </section>
   <section class="wrap next">
     <span class="eyebrow">Next story</span>

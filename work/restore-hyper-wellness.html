@@ -502,6 +502,35 @@
   @media(min-width:801px){.impact .stats{grid-template-columns:repeat(4,minmax(0,1fr))!important}}
   .gallery.yt{max-width:1480px!important;margin-inline:auto!important}.gallery.yt figure{max-width:822px;width:100%}
   p{text-wrap:pretty}
+  .pg-three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:40px}
+  .pg-three figure{margin:0}.pg-three img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;border-radius:16px;cursor:zoom-in}
+  @media(max-width:800px){.pg-three{grid-template-columns:1fr;gap:12px}.pg-three img{aspect-ratio:4/5}}
+  .voice-pairs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:28px}
+  .vp{background:#f2eee7;border-radius:16px;padding:28px 28px 32px;display:flex;flex-direction:column;gap:18px}
+  .vp-tag{font-size:11px;font-weight:500;letter-spacing:.15em;text-transform:uppercase;color:#8e625b}
+  .vp span{display:block;font:500 10px/1 'DM Sans',sans-serif;letter-spacing:.16em;text-transform:uppercase;margin-bottom:8px}
+  .vp-old{font-size:15px;line-height:1.55;color:#8a8f8b}.vp-old s{text-decoration-color:rgba(138,143,139,.55)}
+  .vp-old span{color:#a3a7a4;text-decoration:none}
+  .vp-new{font:400 22px/1.3 'DM Serif Display',serif;color:#262A27;letter-spacing:-.01em;padding-top:18px;border-top:1px solid #e2d9cc}
+  .vp-new span{color:#E58B7A}
+  @media(max-width:800px){.voice-pairs{grid-template-columns:1fr;gap:12px}.vp-new{font-size:20px}}
+  .voice-before{margin:30px 0 0;max-width:720px}.voice-before img{width:100%;display:block;border-radius:12px;cursor:zoom-in}
+  .voice-before figcaption{font-size:13px;color:#6b716d;margin-top:10px}
+  .redesign{display:grid;grid-template-columns:minmax(0,2.3fr) minmax(0,.8fr);gap:28px;align-items:end;margin-top:8px}
+  .redesign figure{margin:0}
+  .rd-desk{border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 20px 50px -20px rgba(38,42,39,.35)}
+  .rd-bar{height:30px;background:#ece6dc;display:flex;align-items:center;gap:7px;padding:0 14px}.rd-bar i{width:10px;height:10px;border-radius:50%;background:#d6ccbd}
+  .rd-desk img{display:block;width:100%;aspect-ratio:1440/1000;object-fit:cover;object-position:top;cursor:zoom-in}
+  .rd-phone{border:8px solid #262A27;border-radius:34px;overflow:hidden;box-shadow:0 20px 50px -20px rgba(38,42,39,.45)}
+  .rd-phone img{display:block;width:100%;aspect-ratio:390/780;object-fit:cover;object-position:top;cursor:zoom-in}
+  @media(max-width:800px){.redesign{grid-template-columns:1fr;gap:20px}.rd-phone{max-width:260px;margin:0 auto}}
+  .redesign{display:block!important}
+  .rd-desk{max-width:1100px}
+  .rd-bar span{margin-left:auto;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#8e625b}
+  .rd-scroll{height:min(680px,70vh);overflow-y:auto;overscroll-behavior:contain}
+  .rd-scroll img{aspect-ratio:auto!important;object-fit:initial!important;cursor:default!important}
+  .voice-pairs.shipped .vp-new{border-top:0;padding-top:0;font-size:24px}
+  .voice-pairs.shipped .vp{justify-content:flex-start;gap:16px}
 </style>
 </head>
 <body>
@@ -512,7 +541,7 @@
     
     <div class="hero-split"><div class="hero-copy"><div class="eyebrow">Restore Hyper Wellness / Brand, content, and creative systems</div>
     <h1>Making wellness <span class="nw">personal<span class="period">.</span></span></h1><p class="lede">Wellness science is complicated. Feeling better shouldn’t be. I gave Restore a voice that makes the science easy to understand and makes it feel personal. Our team brings it to life in photography, content, and campaigns, with a look as elevated as the clients we serve.</p>
-    <p class="roleline"><span>Director, Creative &amp; Content</span><span>2022–present</span><span>National brand + 200+ studios</span></p></div><figure class="hero-img"><img src="../assets/case/restore/sauna-hero.jpg" alt="Infrared Sauna: a woman in a towel, head tilted back, in warm golden light" style="object-position:58% 40%"></figure></div>
+    <p class="roleline"><span>Director, Creative &amp; Content</span><span>2022–present</span><span>National brand + 200+ studios</span></p></div><figure class="hero-img"><img src="../assets/case/restore/cryo-hero.jpg" style="object-position:40% 40%" alt="Cryotherapy: a woman in a robe and beanie smiles as she steps toward the misty chamber"></figure></div>
   </header>
 
   <section class="impact"><div class="wrap">
@@ -525,18 +554,31 @@
     </div>
   </div></section>
 
+  <section class="wrap chapter ch-voice">
+    <div class="ch-label">Brand voice</div>
+    <div class="ch-body">
+      <h2>From Do More to feel <span class="nw">better<span class="period">.</span></span></h2>
+      <p>When I joined, Restore led with its tagline, Do More. For clients who were already worn out, it sounded like one more thing to do. So I pulled back on it and shifted our voice to lead with how people feel. Doing more became the result, not the ask. I captured it all in our Brand Voice Guide: talk like a smart friend who knows the science.</p>
+    </div>
+  </section>
+  <section class="wrap voice-pairs shipped">
+    <div class="vp"><div class="vp-tag">Email · IV Drip Therapy</div><div class="vp-new">You’re probably already taking supplements. But if you’re still feeling fatigued, foggy or run down, there’s a reason. And it’s not you.</div></div>
+    <div class="vp"><div class="vp-tag">Email · IV Drips</div><div class="vp-new">What if feeling better took less than an hour?</div></div>
+    <div class="vp"><div class="vp-tag">Email · NAD+ and Niagen (NR) Plans</div><div class="vp-new">You’ve felt the difference. Now make it part of your routine.</div></div>
+  </section>
+
   <section class="wrap chapter ch-photo">
     <div class="ch-label">Photography</div>
     <div class="ch-body">
       <h2>Photography that sells the <span class="nw">feeling<span class="period">.</span></span></h2>
-      <p>Wellness is a feeling before it’s a treatment. Our photography captures how it feels: the stillness of an Infrared Sauna, the rush of Cryotherapy, the calm of an IV Drip. Every shoot starts with one question: how should this feel?</p>
+      <p>Wellness is a feeling before it’s a treatment. Our photography captures how it feels: the stillness of an Infrared Sauna, the rush of Cryotherapy, the glow of Red Light Therapy. Every shoot starts with one question: how should this feel?</p>
     </div>
   </section>
   <section class="wrap photo-gallery">
-    <div class="pg-block">
-      <figure class="pg-tall"><img src="../assets/case/restore/cryo-2026.jpg" alt="Cryotherapy: a woman in a robe and beanie, lit in moody blue" loading="lazy" style="object-position:40% 50%"></figure>
-      <figure class="pg-land"><img src="../assets/case/restore/gallery/redlight-wide.jpg?v=2" alt="Red Light Therapy: a woman with eyes closed, framed by two glowing red light panels" loading="lazy" style="object-position:50% 35%"></figure>
-      <figure class="pg-land"><img src="../assets/case/restore/gallery/sauna-close.jpg" alt="Infrared Sauna: a close-up of a woman in a towel, her skin glowing with warmth" loading="lazy" style="object-position:50% 10%"></figure>
+    <div class="pg-three">
+      <figure><img src="../assets/case/restore/gallery/redlight-stretch.jpg?v=2" alt="Red Light Therapy: a woman stretches, eyes closed, in the glow of a red light panel" loading="lazy" style="object-position:50% 50%"></figure>
+      <figure><img src="../assets/case/restore/gallery/sauna-back.jpg" alt="Infrared Sauna: a woman in a towel, hands in her hair, beads of sweat on her back in warm light" loading="lazy" style="object-position:50% 30%"></figure>
+      <figure><img src="../assets/case/restore/gallery/cryo-woman.jpg" alt="Cryotherapy: a woman in a towel and beanie beams as she steps out of the misty chamber" loading="lazy" style="object-position:50% 30%"></figure>
     </div>
   </section>
 
@@ -544,7 +586,7 @@
     <div class="ch-label">Brand moments</div>
     <div class="ch-body">
       <h2>Owning National Wellness <span class="nw">Month<span class="period">.</span></span></h2>
-      <p>Competitors treated National Wellness Month as nothing more than a blog topic. I saw a moment Restore could own. In 2024, our team delivered 150+ pieces of creative across every channel for a $3.7M promo month. We’ve reinvented it every year since. In 2026, we centered it on Know Your Numbers: a reason to discover what your body needs, from the inside out.</p>
+      <p>Competitors treated National Wellness Month as a blog topic. I saw a moment Restore could own. In 2024, our team delivered 150+ pieces of creative across every channel for a $3.7M promo month. We’ve reinvented it every year since. In 2026, we centered it on Know Your Numbers, a reason to discover what your body needs, from the inside out.</p>
     </div>
   </section>
   <section class="wrap nwm-row">
@@ -585,7 +627,7 @@
     <div class="ch-label">Lifecycle</div>
     <div class="ch-body">
       <h2>Emails worth <span class="nw">opening<span class="period">.</span></span></h2>
-      <p>A discount gets attention. A reason gets the booking. So no offer goes out on its own: every email pairs it with what the therapy does, who it’s for, and why it matters now.</p>
+      <p>A discount gets attention. A reason gets the booking. So no offer goes out on its own: every email pairs it with what the therapy does, who it’s for, and why it matters now. I write every one, and I plan the calendar behind every client touchpoint.</p>
     </div>
   </section>
   <section class="wrap emails-ba mail-row">
@@ -620,7 +662,7 @@
     <div class="ch-label">Know More, Do More</div>
     <div class="ch-body">
       <h3 class="sub-h">From articles to a content platform<span class="period">.</span></h3>
-      <p>Our content was never just a search play. It was a full platform we called Know More, Do More: a weekly newsletter, monthly Members-Only Nights led by our experts, the blog, and a print magazine our clients read in studio. The newsletter reached click-through rates as high as 3.19%.</p>
+      <p>Our content was never just a search play. It was a full platform we called Know More, Do More: a weekly newsletter with click-through rates as high as 3.19%, monthly Members-Only Nights led by our experts, the blog, and a print magazine our clients read in studio.</p>
     </div>
   </section>
   <section class="wrap emails-ba mail-row newsletters">
@@ -670,7 +712,7 @@ document.querySelectorAll('.video[data-yt] a').forEach(function(a){
 <script>
 (function(){
   var lb=document.querySelector('.lightbox'),big=lb.querySelector('img'),cnt=lb.querySelector('.lb-count'),prev=lb.querySelector('.lb-prev'),next=lb.querySelector('.lb-next'),group=[],idx=0,last;
-  var sel='.photo-gallery img, .nwm-row img, .gallery figure img, .artifact img, figure.ad img, figure.loop video';var vid=lb.querySelector('.lb-video');
+  var sel='.photo-gallery img, .voice-before img, .nwm-row img, .gallery figure img, .artifact img, figure.ad img, figure.loop video';var vid=lb.querySelector('.lb-video');
   function groupOf(img){if(img.closest('.gallery.team'))return [].slice.call(document.querySelectorAll('.gallery.team img'));var box=img.closest('.panel')||img.closest('section');return [].slice.call(box.querySelectorAll(sel))}
   function render(){var i=group[idx];var isV=i.tagName==='VIDEO';big.hidden=isV;vid.hidden=!isV;if(isV){vid.src=i.currentSrc||i.src;vid.play().catch(function(){})}else{vid.pause();big.src=i.currentSrc||i.src;big.alt=i.alt;}var many=group.length>1;prev.hidden=next.hidden=cnt.hidden=!many;cnt.textContent=(idx+1)+' / '+group.length}
   function open(img){last=img;group=groupOf(img);idx=group.indexOf(img);render();lb.classList.add('open');document.body.style.overflow='hidden';lb.querySelector('.lb-close').focus()}
